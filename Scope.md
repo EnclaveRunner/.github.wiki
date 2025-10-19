@@ -6,7 +6,7 @@ Developers should be able to execute and manage jobs from their project.
 
 Platforms might implement the framework for community provided extensions/plugins that need to run isolated. Users choose extensions (in the form of artifacts) from a public offering (marketplace). Enclave would only provide the means to, again, execute and manage the artifacts and jobs, but platforms need to implement permissions, blueprints and interfaces themself.
 
-For easy adoption a CLI and Web GUI are provided that allows developers to monitor and debug Enclave. Additionally monitoring through prometheus is supported natively.
+For easy adoption a CLI and Web GUI are provided that allow developers to monitor and debug jobs running on Enclave. Additionally monitoring through prometheus is supported natively.
 
 Aimed benefits
 * Lightweight through the use of Web Assembly
