@@ -1,1 +1,3 @@
-Welcome to the .github wiki!
+# Content
+
+## [Glossary](https://github.com/EnclaveRunner/.github/wiki/Glossary)
