@@ -19,4 +19,4 @@ A registry must provide the following endpoints:
 
 # General Architecture Overview
 
-<img width="1137" height="496" alt="image" src="https://github.com/user-attachments/assets/53ed3137-45c9-42b1-963e-4140d6e0b17b" />
+<img width="1000" height="400" alt="image" src="https://github.com/user-attachments/assets/53ed3137-45c9-42b1-963e-4140d6e0b17b" />
