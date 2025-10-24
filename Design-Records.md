@@ -19,4 +19,6 @@ A registry must provide the following endpoints:
 
 # General Architecture Overview
 
-<img width="1000" height="400" alt="image" src="https://github.com/user-attachments/assets/53ed3137-45c9-42b1-963e-4140d6e0b17b" />
+<img width="1764" height="749" alt="enclave-high-level-architecture-2" src="https://github.com/user-attachments/assets/a31c8ec8-e92f-4ee5-80b6-9a7db17f09da" />
+
+
