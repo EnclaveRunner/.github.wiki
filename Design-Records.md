@@ -16,3 +16,7 @@ A registry must provide the following endpoints:
 - `tag`: Edit the tags of an artifact version. 
 - `artifact`: Manage artifacts.
 - `list-artifacts`: Query stored artifacts
+
+# General Architecture Overview
+
+<img width="1137" height="496" alt="image" src="https://github.com/user-attachments/assets/53ed3137-45c9-42b1-963e-4140d6e0b17b" />
