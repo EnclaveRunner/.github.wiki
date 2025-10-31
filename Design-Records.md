@@ -17,6 +17,9 @@ A registry must provide the following endpoints:
 - `artifact`: Manage artifacts.
 - `list-artifacts`: Query stored artifacts
 
+Planned Architecture
+<img width="749" alt="registry" src="https://github.com/user-attachments/assets/24df5ce4-fced-4485-a69e-dafca18f5959" />
+
 # General Architecture Overview
 
 <img width="1764" alt="enclave-high-level-architecture-2" src="https://github.com/user-attachments/assets/a31c8ec8-e92f-4ee5-80b6-9a7db17f09da" />
