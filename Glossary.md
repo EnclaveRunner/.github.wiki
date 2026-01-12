@@ -21,6 +21,23 @@ The information consists of:
 * (Optional) Priority
 * (TBD) Callback route
 
+Example:
+
+```yaml
+apiVersion: blueprint.enclave-runner.de/v1alpha1
+kind: Blueprint
+metadata:
+  name: myBlueprint
+spec:
+    source: <source>/<user>/<artifact>:hash:<hash>
+    function: myFunc                     # default: main
+    params:
+      - key: username                    # enables support for value references
+        value: joe
+    callback: https://callback.com/xyz   # the URL that will be called once the job terminates
+    retention: 1d                        # period after which a terminated job will be deleted
+
+```
 ### Permission Group (Manifest)
 
 Wraps multiple Permissions and/or Permission Groups
@@ -32,6 +49,16 @@ Permissions allow jobs to access information outside the sandbox. By default a j
 ### Job
 
 A job is a realized Blueprint that is spawned by the API Server
+
+#### Receive Results of a finished job
+**Option 1 - Polling:**
+
+-> poll the API-Server for the result of a given job
+
+**Option 2 - WebHook:**
+
+-> specify callback URL in blueprint that will be called by a finished job including the job status
+
 
 ### Artifact
 
