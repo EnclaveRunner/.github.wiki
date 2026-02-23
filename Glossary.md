@@ -29,10 +29,16 @@ kind: Blueprint
 metadata:
   name: myBlueprint
 spec:
-    source: <source>/<user>/<artifact>:hash:<hash>
+    source: <namespace>:<world>/<interface>@hash:<hash>
     function: myFunc                     # default: main
     params:
-      - key: username                    # enables support for value references
+      - 125
+      - true
+      - "Test"
+    args:
+      - "command"
+    env:
+      - key: USERNAME                    # enables support for value references
         value: joe
     callback: https://callback.com/xyz   # the URL that will be called once the job terminates
     retention: 1d                        # period after which a terminated job will be deleted
