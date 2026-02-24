@@ -71,7 +71,9 @@ A job is a realized Blueprint that is spawned by the API Server
 stateDiagram-v2
     [*] --> queued
 
-    queued --> running: Picked up by runner
+    queued --> assigned: Picked up by runner
+    assigned --> running: Job started running
+    assigned --> failed: Job initialization failed
 
     running --> queued: Threw error and is retried
     running --> succeeded: Completed successfully
