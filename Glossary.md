@@ -65,6 +65,19 @@ A job is a realized Blueprint that is spawned by the API Server
 
 -> specify callback URL in blueprint that will be called by a finished job including the job status
 
+#### Lifecycle
+
+```mermaid
+stateDiagram-v2
+    [*] --> queued
+
+    queued --> running: Picked up by runner
+
+    running --> queued: Threw error and is retried
+    running --> succeeded: Completed successfully
+    running --> failed: Cannot be retried and fails permanently
+```
+
 
 ### Artifact
 
