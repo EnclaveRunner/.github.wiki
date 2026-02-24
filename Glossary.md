@@ -9,7 +9,7 @@ The following kinds are defined:
 
 ### Blueprint (Manifest)
 
-A blueprint contains information about a job that should be executed once, or on a schedule.
+A blueprint contains information about a task that should be executed once, or on a schedule.
 
 The information consists of:
 * The kind of artifact
@@ -40,7 +40,7 @@ spec:
     env:
       - key: USERNAME                    # enables support for value references
         value: joe
-    callback: https://callback.com/xyz   # the URL that will be called once the job terminates
+    callback: https://callback.com/xyz   # the URL that will be called once the task terminates
     retention: 1d                        # period after which a terminated job will be deleted
 
 ```
@@ -52,18 +52,18 @@ Wraps multiple Permissions and/or Permission Groups
 
 Permissions allow jobs to access information outside the sandbox. By default a job has no permissions and is fully isolated.
 
-### Job
+### Task
 
-A job is a realized Blueprint that is spawned by the API Server
+A task is a realized Blueprint that is spawned by the API Server
 
-#### Receive Results of a finished job
+#### Receive Results of a finished task
 **Option 1 - Polling:**
 
--> poll the API-Server for the result of a given job
+-> poll the API-Server for the result of a given task
 
 **Option 2 - WebHook:**
 
--> specify callback URL in blueprint that will be called by a finished job including the job status
+-> specify callback URL in blueprint that will be called by a finished task including the task status
 
 #### Lifecycle
 
@@ -72,8 +72,8 @@ stateDiagram-v2
     [*] --> queued
 
     queued --> assigned: Picked up by runner
-    assigned --> running: Job started running
-    assigned --> failed: Job initialization failed
+    assigned --> running: Task started running
+    assigned --> failed: Task initialization failed
 
     running --> queued: Threw error and is retried
     running --> succeeded: Completed successfully
