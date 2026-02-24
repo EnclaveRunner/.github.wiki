@@ -67,7 +67,7 @@ A task is a realized Blueprint that is spawned by the API Server
 
 #### Lifecycle
 
-```mermaid
+<pre class="mermaid bg-white flex justify-center">
 stateDiagram-v2
     [*] --> queued
 
@@ -78,7 +78,7 @@ stateDiagram-v2
     running --> queued: Threw error and is retried
     running --> succeeded: Completed successfully
     running --> failed: Cannot be retried and fails permanently
-```
+<pre class="mermaid bg-white flex justify-center">
 
 
 ### Artifact
