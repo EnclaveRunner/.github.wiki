@@ -29,7 +29,7 @@ kind: Blueprint
 metadata:
   name: myBlueprint
 spec:
-    source: <namespace>:<world>/<interface>@hash:<hash>
+    source: <namespace>:<name>/<interface>/function@:<tag>
     function: myFunc                     # default: main
     params:
       - 125
